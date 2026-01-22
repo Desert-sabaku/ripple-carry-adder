@@ -1,0 +1,11 @@
+inherit_from: .rubocop_todo.yml
+
+plugins:
+    - rubocop-minitest
+    - rubocop-performance
+
+Style/StringLiterals:
+    EnforcedStyle: double_quotes
+
+Style/FrozenStringLiteralComment:
+    Enabled: false
